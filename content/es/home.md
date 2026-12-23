@@ -1,0 +1,1 @@
+Explorando la geometría escondida en las estructuras algebraicas. Mi investigación conecta la geometría tropical con la geometría enumerativa, la geometría algebraica real y la teoría de intersecciones.
